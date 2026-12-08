@@ -1,4 +1,4 @@
-# BrewBudget
+# Brews
 A lightweight, installable coffee-price comparison web app centered on 100 Northern Avenue, Boston.
 
 ## Publish with GitHub Pages
@@ -9,3 +9,5 @@ A lightweight, installable coffee-price comparison web app centered on 100 North
 5. On iPhone, open the URL in Safari, then choose **Share → Add to Home Screen**.
 
 Prices are manually entered and stored locally on each device. This version does not query Google Places or retrieve live menu prices. Shop addresses and distance estimates are starter data, not verified live results.
+
+Ratings are saved locally, independently for coffee quality and atmosphere. Tap a selected rating again to clear it. Existing price storage keys are unchanged.
